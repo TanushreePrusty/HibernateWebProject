@@ -1,0 +1,13 @@
+<web-app>
+
+  <servlet>
+    <servlet-name>emp</servlet-name>
+    <servlet-class>com.test.EmployeeServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>emp</servlet-name>
+    <url-pattern>/save</url-pattern>
+  </servlet-mapping>
+
+</web-app>
